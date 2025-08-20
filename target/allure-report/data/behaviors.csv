@@ -1,0 +1,6 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"0","","0","Test Booking Service API","2","0","Add a new booking","0"
+"0","","0","Test Booking Service API","1","0","View bookings by train class","0"
+"0","","0","Test Booking Service API","1","0","Delete an existing booking by ID","0"
+"0","","0","Test Booking Service API","1","0","View a booking by a valid ID","0"
+"0","","0","Test Booking Service API","1","0","View the list of all bookings","0"

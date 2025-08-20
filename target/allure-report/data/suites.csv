@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","479","Add a new booking","","Tue Aug 12 23:26:35 IST 2025","passed","Tue Aug 12 23:26:36 IST 2025","","Test Booking Service API","Add a new booking",""
+"","360","View bookings by train class","","Tue Aug 12 23:26:36 IST 2025","passed","Tue Aug 12 23:26:37 IST 2025","","Test Booking Service API","View bookings by train class",""
+"","344","Delete an existing booking by ID","","Tue Aug 12 23:26:37 IST 2025","passed","Tue Aug 12 23:26:37 IST 2025","","Test Booking Service API","Delete an existing booking by ID",""
+"","332","View a booking by a valid ID","","Tue Aug 12 23:26:36 IST 2025","passed","Tue Aug 12 23:26:36 IST 2025","","Test Booking Service API","View a booking by a valid ID",""
+"","389","View the list of all bookings","","Tue Aug 12 23:26:36 IST 2025","passed","Tue Aug 12 23:26:36 IST 2025","","Test Booking Service API","View the list of all bookings",""
+"","3640","Add a new booking","","Tue Aug 12 23:26:31 IST 2025","passed","Tue Aug 12 23:26:35 IST 2025","","Test Booking Service API","Add a new booking",""
