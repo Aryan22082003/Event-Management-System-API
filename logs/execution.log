@@ -793,3 +793,62 @@
 2025-08-20 12:23:57 [main] INFO  stepdefinitions.BookingServiceSteps - Sending DELETE request to endpoint: /TrainAPI/BookingService/deleteBookingById/1501
 2025-08-20 12:23:57 [main] INFO  stepdefinitions.BookingServiceSteps - DELETE request completed with status code: 200
 2025-08-20 12:23:57 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+2025-08-20 12:41:48 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+2025-08-20 12:41:48 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: ydVZ6i-B8AGz5dBYPQu6fw
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: oD2Lg5qLpSklbRWSHlpptM--oiMrqq-FDF-AWqX_h8k
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Sending POST request to endpoint: /TrainAPI/BookingService/addBooking
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Booking details: bookingId=1501, bookingDate=01/01/2022, departCity=Coimbatore, arrivalCity=Chennai, passengerCount=3, trainName=ChennaiExpress, passengerName=Sam, trainClass=ThirdAC, ticketType=GENERAL
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - POST request completed with status code: 200
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Checking if passenger 'Sam' exists in the response list
+2025-08-20 12:41:50 [main] INFO  stepdefinitions.BookingServiceSteps - Passenger 'Sam' found successfully
+2025-08-20 12:41:50 [main] DEBUG stepdefinitions.BookingServiceSteps - Full Response Body: [{"bookingId":1001,"bookingDate":"23/11/2021","departCity":"Chennai","arrivalCity":"Coimbatore","passengerCount":1,"trainName":"Chennai Express","passengerName":"Rakesh","trainClass":"SLEEPER","ticketType":"GENERAL"},{"bookingId":3101,"bookingDate":"24/12/2021","departCity":"Chennai","arrivalCity":"Madurai","passengerCount":1,"trainName":"Madurai Express","passengerName":"Priya","trainClass":"THIRDAC","ticketType":"GENERAL"},{"bookingId":1501,"bookingDate":"01/01/2022","departCity":"Coimbatore","arrivalCity":"Chennai","passengerCount":3,"trainName":"ChennaiExpress","passengerName":"Sam","trainClass":"ThirdAC","ticketType":"GENERAL"}]
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: DSmYOxS9tFT_FQqYwownkQ
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: RfEkexyiymz-i41MDhQXW0tFho0HP1mcf__zUyrEA7A
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Sending POST request to endpoint: /TrainAPI/BookingService/addBooking
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Booking details: bookingId=3501, bookingDate=01/01/2025, departCity=Mumbai, arrivalCity=Chennai, passengerCount=7, trainName=ChennaiExpress, passengerName=Aryan, trainClass=ThirdAC, ticketType=GENERAL
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - POST request completed with status code: 200
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Checking if passenger 'Aryan' exists in the response list
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Passenger 'Aryan' found successfully
+2025-08-20 12:41:51 [main] DEBUG stepdefinitions.BookingServiceSteps - Full Response Body: [{"bookingId":1001,"bookingDate":"23/11/2021","departCity":"Chennai","arrivalCity":"Coimbatore","passengerCount":1,"trainName":"Chennai Express","passengerName":"Rakesh","trainClass":"SLEEPER","ticketType":"GENERAL"},{"bookingId":3101,"bookingDate":"24/12/2021","departCity":"Chennai","arrivalCity":"Madurai","passengerCount":1,"trainName":"Madurai Express","passengerName":"Priya","trainClass":"THIRDAC","ticketType":"GENERAL"},{"bookingId":3501,"bookingDate":"01/01/2025","departCity":"Mumbai","arrivalCity":"Chennai","passengerCount":7,"trainName":"ChennaiExpress","passengerName":"Aryan","trainClass":"ThirdAC","ticketType":"GENERAL"}]
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: Jic70nlHdDw6HeOXiKGQYQ
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: DXmrFDvOhPSxpKy1EZ7kuhQc0Aj-NSVnJr8Tm4DSpHw
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingList
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Validating that the response list is not empty
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: FAepNzNBvbLGcy0S7hqa3Q
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: TefnAjkX97WAp5gSI6bkMNKs_G7pqQHuISJvg5Zptao
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingById/1001
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Expected Passenger Name: Rakesh, Actual Passenger Name: Rakesh
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: kKgRfUl78xCIt6Dy7n7vgw
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: v9hnCHSrNsW-0fltq2Z8WqvArrpakanoeCkrx4xHbwg
+2025-08-20 12:41:51 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingByClass?trainClass=SLEEPER
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Expected Train Class: SLEEPER, Actual Train Class: SLEEPER
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: 2BcZZY5suBkffA9LS2edWw
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: -DXhsgdtKAzYU2ia7BSduUTPtdUsKS6X8UKn4Yjt17k
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Sending DELETE request to endpoint: /TrainAPI/BookingService/deleteBookingById/1501
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - DELETE request completed with status code: 200
+2025-08-20 12:41:52 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="5.655" tests="6" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="5.687" tests="6" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Users\dalvi\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\dalvi\AppData\Local\Temp\surefire9931332149071275976\surefirebooter-20250820122350552_3.jar C:\Users\dalvi\AppData\Local\Temp\surefire9931332149071275976 2025-08-20T12-23-50_363-jvmRun1 surefire-20250820122350552_1tmp surefire_0-20250820122350552_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\dalvi\AppData\Local\Temp\surefire1837903311375768342\surefirebooter-20250820124146212_3.jar C:\Users\dalvi\AppData\Local\Temp\surefire1837903311375768342 2025-08-20T12-41-46_065-jvmRun1 surefire-20250820124146212_1tmp surefire_0-20250820124146212_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\dalvi\eclipse-workspace\EventManagementAPI\target\test-classes;C:\Users\dalvi\eclipse-workspace\EventManagementAPI\target\classes;C:\Users\dalvi\.m2\repository\io\rest-assured\rest-assured\5.5.5\rest-assured-5.5.5.jar;C:\Users\dalvi\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\dalvi\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\dalvi\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\dalvi\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\dalvi\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\dalvi\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\dalvi\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\dalvi\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\dalvi\.m2\repository\io\rest-assured\xml-path\5.5.5\xml-path-5.5.5.jar;C:\Users\dalvi\.m2\repository\io\rest-assured\json-path\5.5.5\json-path-5.5.5.jar;C:\Users\dalvi\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\dalvi\.m2\repository\io\rest-assured\rest-assured-common\5.5.5\rest-assured-common-5.5.5.jar;C:\Users\dalvi\.m2\repository\org\json\json\20250517\json-20250517.jar;C:\Users\dalvi\.m2\repository\com\google\code\gson\gson\2.13.1\gson-2.13.1.jar;C:\Users\dalvi\.m2\repository\com\google\errorprone\error_prone_annotations\2.38.0\error_prone_annotations-2.38.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-java\4.34.0\selenium-java-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-api\4.34.0\selenium-api-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.34.0\selenium-chrome-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.34.0\selenium-chromium-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-json\4.34.0\selenium-json-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.34.0\selenium-manager-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.34.0\selenium-devtools-v136-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v137\4.34.0\selenium-devtools-v137-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v138\4.34.0\selenium-devtools-v138-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.34.0\selenium-edge-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.34.0\selenium-firefox-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-http\4.34.0\selenium-http-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.34.0\selenium-ie-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.34.0\selenium-remote-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\dalvi\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\dalvi\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\dalvi\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-api\1.51.0\opentelemetry-api-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-context\1.51.0\opentelemetry-context-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.51.0\opentelemetry-exporter-logging-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.51.0\opentelemetry-sdk-common-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.51.0\opentelemetry-sdk-extension-autoconfigure-spi-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.51.0\opentelemetry-sdk-extension-autoconfigure-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.51.0\opentelemetry-sdk-trace-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.51.0\opentelemetry-sdk-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.51.0\opentelemetry-sdk-metrics-1.51.0.jar;C:\Users\dalvi\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.51.0\opentelemetry-sdk-logs-1.51.0.jar;C:\Users\dalvi\.m2\repository\net\bytebuddy\byte-buddy\1.17.6\byte-buddy-1.17.6.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-os\4.34.0\selenium-os-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.34.0\selenium-safari-driver-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\seleniumhq\selenium\selenium-support\4.34.0\selenium-support-4.34.0.jar;C:\Users\dalvi\.m2\repository\org\slf4j\slf4j-simple\2.0.17\slf4j-simple-2.0.17.jar;C:\Users\dalvi\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\dalvi\.m2\repository\org\apache\logging\log4j\log4j-core\2.20.0\log4j-core-2.20.0.jar;C:\Users\dalvi\.m2\repository\org\apache\logging\log4j\log4j-api\2.20.0\log4j-api-2.20.0.jar;C:\Users\dalvi\.m2\repository\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar;C:\Users\dalvi\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\dalvi\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\dalvi\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\dalvi\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\dalvi\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-java\7.12.0\cucumber-java-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-core\7.12.0\cucumber-core-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-gherkin\7.12.0\cucumber-gherkin-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.12.0\cucumber-gherkin-messages-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\tag-expressions\5.0.1\tag-expressions-5.0.1.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-expressions\16.1.2\cucumber-expressions-16.1.2.jar;C:\Users\dalvi\.m2\repository\io\cucumber\datatable\7.12.0\datatable-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-plugin\7.12.0\cucumber-plugin-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\docstring\7.12.0\docstring-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\html-formatter\20.3.0\html-formatter-20.3.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\ci-environment\9.2.0\ci-environment-9.2.0.jar;C:\Users\dalvi\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\dalvi\.m2\repository\io\cucumber\cucumber-testng\7.12.0\cucumber-testng-7.12.0.jar;C:\Users\dalvi\.m2\repository\io\qameta\allure\allure-testng\2.29.1\allure-testng-2.29.1.jar;C:\Users\dalvi\.m2\repository\io\qameta\allure\allure-java-commons\2.29.1\allure-java-commons-2.29.1.jar;C:\Users\dalvi\.m2\repository\io\qameta\allure\allure-model\2.29.1\allure-model-2.29.1.jar;C:\Users\dalvi\.m2\repository\io\qameta\allure\allure-test-filter\2.29.1\allure-test-filter-2.29.1.jar;C:\Users\dalvi\.m2\repository\io\qameta\allure\allure-junit4\2.29.1\allure-junit4-2.29.1.jar;C:\Users\dalvi\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.25.0\allure-cucumber7-jvm-2.25.0.jar;C:\Users\dalvi\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\dalvi\.m2\repository\com\aventstack\extentreports\5.0.9\extentreports-5.0.9.jar;C:\Users\dalvi\.m2\repository\io\reactivex\rxjava3\rxjava\3.0.4\rxjava-3.0.4.jar;C:\Users\dalvi\.m2\repository\org\reactivestreams\reactive-streams\1.0.3\reactive-streams-1.0.3.jar;C:\Users\dalvi\.m2\repository\org\freemarker\freemarker\2.3.30\freemarker-2.3.30.jar;C:\Users\dalvi\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.2\webdrivermanager-5.6.2.jar;C:\Users\dalvi\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\dalvi\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\dalvi\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\dalvi\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\dalvi\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\dalvi\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\dalvi\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\dalvi\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\dalvi\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\dalvi\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\dalvi\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\dalvi\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\dalvi\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\dalvi\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\dalvi\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\dalvi\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\dalvi\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\dalvi\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\dalvi\.m2\repository\org\apache\poi\poi\5.4.1\poi-5.4.1.jar;C:\Users\dalvi\.m2\repository\commons-codec\commons-codec\1.18.0\commons-codec-1.18.0.jar;C:\Users\dalvi\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\dalvi\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\dalvi\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\dalvi\.m2\repository\org\apache\poi\poi-ooxml\5.4.1\poi-ooxml-5.4.1.jar;C:\Users\dalvi\.m2\repository\org\apache\poi\poi-ooxml-lite\5.4.1\poi-ooxml-lite-5.4.1.jar;C:\Users\dalvi\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\dalvi\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\dalvi\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\dalvi\.m2\repository\org\apache\commons\commons-compress\1.27.1\commons-compress-1.27.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\dalvi\AppData\Local\Temp\surefire9931332149071275976\surefirebooter-20250820122350552_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\dalvi\AppData\Local\Temp\surefire1837903311375768342\surefirebooter-20250820124146212_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.8+9-LTS"/>
@@ -60,121 +60,121 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="runScenario[&quot;Add a new booking&quot;, &quot;Test Booking Service API&quot;](1)" classname="runner.TestRunner" time="2.842">
+  <testcase name="runScenario[&quot;Add a new booking&quot;, &quot;Test Booking Service API&quot;](1)" classname="runner.TestRunner" time="3.054">
     <system-out><![CDATA[
 @API @Positive @AddBooking
 Scenario Outline: Add a new booking                                                                                                                                                                # src/test/resources/features/Booking.feature:15
-12:23:53.642 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
-12:23:53.648 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
-12:23:55.333 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: p4_lJhRwTdq9pV4-6NCjww
-12:23:55.333 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
-12:23:55.412 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: Of-bzE5QnZf6NwvXY9djKes7xgwhF17_b1Db7R4JOVQ
+12:41:48.969 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+12:41:48.972 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+12:41:50.734 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: ydVZ6i-B8AGz5dBYPQu6fw
+12:41:50.735 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+12:41:50.809 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: oD2Lg5qLpSklbRWSHlpptM--oiMrqq-FDF-AWqX_h8k
   Given Get the valid access token                                                                                                                                                                 # stepdefinitions.BookingServiceSteps.get_the_valid_access_token()
-12:23:55.419 [main] INFO  stepdefinitions.BookingServiceSteps - Sending POST request to endpoint: /TrainAPI/BookingService/addBooking
-12:23:55.420 [main] INFO  stepdefinitions.BookingServiceSteps - Booking details: bookingId=1501, bookingDate=01/01/2022, departCity=Coimbatore, arrivalCity=Chennai, passengerCount=3, trainName=ChennaiExpress, passengerName=Sam, trainClass=ThirdAC, ticketType=GENERAL
-12:23:55.495 [main] INFO  stepdefinitions.BookingServiceSteps - POST request completed with status code: 200
+12:41:50.817 [main] INFO  stepdefinitions.BookingServiceSteps - Sending POST request to endpoint: /TrainAPI/BookingService/addBooking
+12:41:50.818 [main] INFO  stepdefinitions.BookingServiceSteps - Booking details: bookingId=1501, bookingDate=01/01/2022, departCity=Coimbatore, arrivalCity=Chennai, passengerCount=3, trainName=ChennaiExpress, passengerName=Sam, trainClass=ThirdAC, ticketType=GENERAL
+12:41:50.875 [main] INFO  stepdefinitions.BookingServiceSteps - POST request completed with status code: 200
   When I send a POST request to "/TrainAPI/BookingService/addBooking" with the following details "1501", "01/01/2022", "Coimbatore", "Chennai", "3", "ChennaiExpress", "Sam", "ThirdAC", "GENERAL" # stepdefinitions.BookingServiceSteps.i_send_a_post_request_to_with_the_following_details(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
-12:23:55.496 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+12:41:50.876 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
   Then the status code should be 200                                                                                                                                                               # stepdefinitions.BookingServiceSteps.the_status_code_should_be(java.lang.Integer)
-12:23:55.498 [main] INFO  stepdefinitions.BookingServiceSteps - Checking if passenger 'Sam' exists in the response list
-12:23:55.549 [main] INFO  stepdefinitions.BookingServiceSteps - Passenger 'Sam' found successfully
-12:23:55.549 [main] DEBUG stepdefinitions.BookingServiceSteps - Full Response Body: [{"bookingId":1001,"bookingDate":"23/11/2021","departCity":"Chennai","arrivalCity":"Coimbatore","passengerCount":1,"trainName":"Chennai Express","passengerName":"Rakesh","trainClass":"SLEEPER","ticketType":"GENERAL"},{"bookingId":3101,"bookingDate":"24/12/2021","departCity":"Chennai","arrivalCity":"Madurai","passengerCount":1,"trainName":"Madurai Express","passengerName":"Priya","trainClass":"THIRDAC","ticketType":"GENERAL"},{"bookingId":1501,"bookingDate":"01/01/2022","departCity":"Coimbatore","arrivalCity":"Chennai","passengerCount":3,"trainName":"ChennaiExpress","passengerName":"Sam","trainClass":"ThirdAC","ticketType":"GENERAL"}]
+12:41:50.877 [main] INFO  stepdefinitions.BookingServiceSteps - Checking if passenger 'Sam' exists in the response list
+12:41:50.950 [main] INFO  stepdefinitions.BookingServiceSteps - Passenger 'Sam' found successfully
+12:41:50.950 [main] DEBUG stepdefinitions.BookingServiceSteps - Full Response Body: [{"bookingId":1001,"bookingDate":"23/11/2021","departCity":"Chennai","arrivalCity":"Coimbatore","passengerCount":1,"trainName":"Chennai Express","passengerName":"Rakesh","trainClass":"SLEEPER","ticketType":"GENERAL"},{"bookingId":3101,"bookingDate":"24/12/2021","departCity":"Chennai","arrivalCity":"Madurai","passengerCount":1,"trainName":"Madurai Express","passengerName":"Priya","trainClass":"THIRDAC","ticketType":"GENERAL"},{"bookingId":1501,"bookingDate":"01/01/2022","departCity":"Coimbatore","arrivalCity":"Chennai","passengerCount":3,"trainName":"ChennaiExpress","passengerName":"Sam","trainClass":"ThirdAC","ticketType":"GENERAL"}]
   And the response list should contain the passenger "Sam"                                                                                                                                         # stepdefinitions.BookingServiceSteps.the_response_list_should_contain_the_passenger(java.lang.String)
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Add a new booking&quot;, &quot;Test Booking Service API&quot;](2)" classname="runner.TestRunner" time="0.355">
+  <testcase name="runScenario[&quot;Add a new booking&quot;, &quot;Test Booking Service API&quot;](2)" classname="runner.TestRunner" time="0.266">
     <system-out><![CDATA[
 @API @Positive @AddBooking
 Scenario Outline: Add a new booking                                                                                                                                                              # src/test/resources/features/Booking.feature:16
-12:23:55.626 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
-12:23:55.627 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
-12:23:55.787 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: oIayXC44bCBI64bFkp_5lg
-12:23:55.787 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
-12:23:55.892 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: EwIr7ThklEW3AxHKcN1rhVWVQiWumP_dnpe7l2GQ9oc
+12:41:51.029 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+12:41:51.030 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+12:41:51.173 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: DSmYOxS9tFT_FQqYwownkQ
+12:41:51.173 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+12:41:51.224 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: RfEkexyiymz-i41MDhQXW0tFho0HP1mcf__zUyrEA7A
   Given Get the valid access token                                                                                                                                                               # stepdefinitions.BookingServiceSteps.get_the_valid_access_token()
-12:23:55.893 [main] INFO  stepdefinitions.BookingServiceSteps - Sending POST request to endpoint: /TrainAPI/BookingService/addBooking
-12:23:55.894 [main] INFO  stepdefinitions.BookingServiceSteps - Booking details: bookingId=3501, bookingDate=01/01/2025, departCity=Mumbai, arrivalCity=Chennai, passengerCount=7, trainName=ChennaiExpress, passengerName=Aryan, trainClass=ThirdAC, ticketType=GENERAL
-12:23:55.951 [main] INFO  stepdefinitions.BookingServiceSteps - POST request completed with status code: 200
+12:41:51.225 [main] INFO  stepdefinitions.BookingServiceSteps - Sending POST request to endpoint: /TrainAPI/BookingService/addBooking
+12:41:51.225 [main] INFO  stepdefinitions.BookingServiceSteps - Booking details: bookingId=3501, bookingDate=01/01/2025, departCity=Mumbai, arrivalCity=Chennai, passengerCount=7, trainName=ChennaiExpress, passengerName=Aryan, trainClass=ThirdAC, ticketType=GENERAL
+12:41:51.270 [main] INFO  stepdefinitions.BookingServiceSteps - POST request completed with status code: 200
   When I send a POST request to "/TrainAPI/BookingService/addBooking" with the following details "3501", "01/01/2025", "Mumbai", "Chennai", "7", "ChennaiExpress", "Aryan", "ThirdAC", "GENERAL" # stepdefinitions.BookingServiceSteps.i_send_a_post_request_to_with_the_following_details(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)
-12:23:55.953 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+12:41:51.271 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
   Then the status code should be 200                                                                                                                                                             # stepdefinitions.BookingServiceSteps.the_status_code_should_be(java.lang.Integer)
-12:23:55.954 [main] INFO  stepdefinitions.BookingServiceSteps - Checking if passenger 'Aryan' exists in the response list
-12:23:55.967 [main] INFO  stepdefinitions.BookingServiceSteps - Passenger 'Aryan' found successfully
-12:23:55.967 [main] DEBUG stepdefinitions.BookingServiceSteps - Full Response Body: [{"bookingId":1001,"bookingDate":"23/11/2021","departCity":"Chennai","arrivalCity":"Coimbatore","passengerCount":1,"trainName":"Chennai Express","passengerName":"Rakesh","trainClass":"SLEEPER","ticketType":"GENERAL"},{"bookingId":3101,"bookingDate":"24/12/2021","departCity":"Chennai","arrivalCity":"Madurai","passengerCount":1,"trainName":"Madurai Express","passengerName":"Priya","trainClass":"THIRDAC","ticketType":"GENERAL"},{"bookingId":3501,"bookingDate":"01/01/2025","departCity":"Mumbai","arrivalCity":"Chennai","passengerCount":7,"trainName":"ChennaiExpress","passengerName":"Aryan","trainClass":"ThirdAC","ticketType":"GENERAL"}]
+12:41:51.273 [main] INFO  stepdefinitions.BookingServiceSteps - Checking if passenger 'Aryan' exists in the response list
+12:41:51.284 [main] INFO  stepdefinitions.BookingServiceSteps - Passenger 'Aryan' found successfully
+12:41:51.285 [main] DEBUG stepdefinitions.BookingServiceSteps - Full Response Body: [{"bookingId":1001,"bookingDate":"23/11/2021","departCity":"Chennai","arrivalCity":"Coimbatore","passengerCount":1,"trainName":"Chennai Express","passengerName":"Rakesh","trainClass":"SLEEPER","ticketType":"GENERAL"},{"bookingId":3101,"bookingDate":"24/12/2021","departCity":"Chennai","arrivalCity":"Madurai","passengerCount":1,"trainName":"Madurai Express","passengerName":"Priya","trainClass":"THIRDAC","ticketType":"GENERAL"},{"bookingId":3501,"bookingDate":"01/01/2025","departCity":"Mumbai","arrivalCity":"Chennai","passengerCount":7,"trainName":"ChennaiExpress","passengerName":"Aryan","trainClass":"ThirdAC","ticketType":"GENERAL"}]
   And the response list should contain the passenger "Aryan"                                                                                                                                     # stepdefinitions.BookingServiceSteps.the_response_list_should_contain_the_passenger(java.lang.String)
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;View the list of all bookings&quot;, &quot;Test Booking Service API&quot;](3)" classname="runner.TestRunner" time="0.315">
+  <testcase name="runScenario[&quot;View the list of all bookings&quot;, &quot;Test Booking Service API&quot;](3)" classname="runner.TestRunner" time="0.267">
     <system-out><![CDATA[
 @API @Positive @ViewBookingList
 Scenario: View the list of all bookings                                   # src/test/resources/features/Booking.feature:19
-12:23:55.980 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
-12:23:55.980 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
-12:23:56.123 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: OdI2-7GYJCp3SzlL-hIoLA
-12:23:56.124 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
-12:23:56.205 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: cOKb5VudfkHa0MKUNnN0saGf7mLMy5tRyiF1xPQXn_I
+12:41:51.296 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+12:41:51.296 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+12:41:51.425 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: Jic70nlHdDw6HeOXiKGQYQ
+12:41:51.425 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+12:41:51.486 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: DXmrFDvOhPSxpKy1EZ7kuhQc0Aj-NSVnJr8Tm4DSpHw
   Given Get the valid access token                                        # stepdefinitions.BookingServiceSteps.get_the_valid_access_token()
-12:23:56.207 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingList
-12:23:56.271 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
+12:41:51.488 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingList
+12:41:51.543 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
   When I send a GET request to "/TrainAPI/BookingService/viewBookingList" # stepdefinitions.BookingServiceSteps.i_send_a_get_request_to(java.lang.String)
-12:23:56.272 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+12:41:51.544 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
   Then the status code should be 200                                      # stepdefinitions.BookingServiceSteps.the_status_code_should_be(java.lang.Integer)
-12:23:56.273 [main] INFO  stepdefinitions.BookingServiceSteps - Validating that the response list is not empty
+12:41:51.545 [main] INFO  stepdefinitions.BookingServiceSteps - Validating that the response list is not empty
   And the response list should not be empty                               # stepdefinitions.BookingServiceSteps.the_response_list_should_not_be_empty()
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;View a booking by a valid ID&quot;, &quot;Test Booking Service API&quot;](4)" classname="runner.TestRunner" time="0.304">
+  <testcase name="runScenario[&quot;View a booking by a valid ID&quot;, &quot;Test Booking Service API&quot;](4)" classname="runner.TestRunner" time="0.253">
     <system-out><![CDATA[
 @API @Positive @ViewBookingById
 Scenario: View a booking by a valid ID                                         # src/test/resources/features/Booking.feature:25
-12:23:56.293 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
-12:23:56.294 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
-12:23:56.444 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: bgoQ4NE0k5IxmqAKB81JwA
-12:23:56.446 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
-12:23:56.508 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: Z417IVQGHTDwqI9aGvsdjr4jsN1yt4rFsUf7zqcpGRo
+12:41:51.563 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+12:41:51.563 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+12:41:51.702 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: FAepNzNBvbLGcy0S7hqa3Q
+12:41:51.702 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+12:41:51.758 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: TefnAjkX97WAp5gSI6bkMNKs_G7pqQHuISJvg5Zptao
   Given Get the valid access token                                             # stepdefinitions.BookingServiceSteps.get_the_valid_access_token()
-12:23:56.509 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingById/1001
-12:23:56.574 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
+12:41:51.759 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingById/1001
+12:41:51.797 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
   When I send a GET request to "/TrainAPI/BookingService/viewBookingById/1001" # stepdefinitions.BookingServiceSteps.i_send_a_get_request_to(java.lang.String)
-12:23:56.576 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+12:41:51.799 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
   Then the status code should be 200                                           # stepdefinitions.BookingServiceSteps.the_status_code_should_be(java.lang.Integer)
-12:23:56.587 [main] INFO  stepdefinitions.BookingServiceSteps - Expected Passenger Name: Rakesh, Actual Passenger Name: Rakesh
+12:41:51.808 [main] INFO  stepdefinitions.BookingServiceSteps - Expected Passenger Name: Rakesh, Actual Passenger Name: Rakesh
   And the response body should have passenger name "Rakesh"                    # stepdefinitions.BookingServiceSteps.the_response_body_should_have_passenger_name(java.lang.String)
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;View bookings by train class&quot;, &quot;Test Booking Service API&quot;](5)" classname="runner.TestRunner" time="0.35">
+  <testcase name="runScenario[&quot;View bookings by train class&quot;, &quot;Test Booking Service API&quot;](5)" classname="runner.TestRunner" time="0.248">
     <system-out><![CDATA[
 @API @Positive @ViewBookingByClass
 Scenario: View bookings by train class                                                          # src/test/resources/features/Booking.feature:31
-12:23:56.598 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
-12:23:56.598 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
-12:23:56.761 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: hP9sEw98IRa23B_OD1fnqg
-12:23:56.761 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
-12:23:56.853 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: FZHI9PAcum9Iw28FhC69oqXjLJwJokeUzwVQCUjvXXM
+12:41:51.816 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+12:41:51.816 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+12:41:51.951 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: kKgRfUl78xCIt6Dy7n7vgw
+12:41:51.951 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+12:41:51.997 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: v9hnCHSrNsW-0fltq2Z8WqvArrpakanoeCkrx4xHbwg
   Given Get the valid access token                                                              # stepdefinitions.BookingServiceSteps.get_the_valid_access_token()
-12:23:56.854 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingByClass?trainClass=SLEEPER
-12:23:56.923 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
+12:41:51.998 [main] INFO  stepdefinitions.BookingServiceSteps - Sending GET request to endpoint: /TrainAPI/BookingService/viewBookingByClass?trainClass=SLEEPER
+12:41:52.043 [main] INFO  stepdefinitions.BookingServiceSteps - GET request completed with status code: 200
   When I send a GET request to "/TrainAPI/BookingService/viewBookingByClass?trainClass=SLEEPER" # stepdefinitions.BookingServiceSteps.i_send_a_get_request_to(java.lang.String)
-12:23:56.924 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+12:41:52.044 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
   Then the status code should be 200                                                            # stepdefinitions.BookingServiceSteps.the_status_code_should_be(java.lang.Integer)
-12:23:56.935 [main] INFO  stepdefinitions.BookingServiceSteps - Expected Train Class: SLEEPER, Actual Train Class: SLEEPER
+12:41:52.057 [main] INFO  stepdefinitions.BookingServiceSteps - Expected Train Class: SLEEPER, Actual Train Class: SLEEPER
   And all bookings in the response should be for the "SLEEPER" class                            # stepdefinitions.BookingServiceSteps.all_bookings_in_the_response_should_be_for_the_class(java.lang.String)
 ]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Delete an existing booking by ID&quot;, &quot;Test Booking Service API&quot;](6)" classname="runner.TestRunner" time="0.311">
+  <testcase name="runScenario[&quot;Delete an existing booking by ID&quot;, &quot;Test Booking Service API&quot;](6)" classname="runner.TestRunner" time="0.229">
     <system-out><![CDATA[
 @API @Positive @DeleteBooking
 Scenario: Delete an existing booking by ID                                          # src/test/resources/features/Booking.feature:37
-12:23:56.946 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
-12:23:56.946 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
-12:23:57.098 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: nEEnlxJcaSX1AdT77-vECg
-12:23:57.099 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
-12:23:57.190 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: 3wBXSIYikP_2y660ttP_1f-ciUqLdeVbjNJn6GH9P50
+12:41:52.066 [main] INFO  stepdefinitions.BookingServiceSteps - Base URI set to https://webapps.tekstac.com
+12:41:52.066 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting auth code for username: user1
+12:41:52.195 [main] INFO  stepdefinitions.BookingServiceSteps - Received auth code: 2BcZZY5suBkffA9LS2edWw
+12:41:52.196 [main] INFO  stepdefinitions.BookingServiceSteps - Requesting access token using auth code
+12:41:52.248 [main] INFO  stepdefinitions.BookingServiceSteps - Access token received: -DXhsgdtKAzYU2ia7BSduUTPtdUsKS6X8UKn4Yjt17k
   Given Get the valid access token                                                  # stepdefinitions.BookingServiceSteps.get_the_valid_access_token()
-12:23:57.191 [main] INFO  stepdefinitions.BookingServiceSteps - Sending DELETE request to endpoint: /TrainAPI/BookingService/deleteBookingById/1501
-12:23:57.246 [main] INFO  stepdefinitions.BookingServiceSteps - DELETE request completed with status code: 200
+12:41:52.249 [main] INFO  stepdefinitions.BookingServiceSteps - Sending DELETE request to endpoint: /TrainAPI/BookingService/deleteBookingById/1501
+12:41:52.284 [main] INFO  stepdefinitions.BookingServiceSteps - DELETE request completed with status code: 200
   When I send a DELETE request to "/TrainAPI/BookingService/deleteBookingById/1501" # stepdefinitions.BookingServiceSteps.i_send_a_delete_request_to(java.lang.String)
-12:23:57.248 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
+12:41:52.285 [main] INFO  stepdefinitions.BookingServiceSteps - Validating status code. Expected: 200, Actual: 200
   Then the status code should be 200                                                # stepdefinitions.BookingServiceSteps.the_status_code_should_be(java.lang.Integer)
 ]]></system-out>
   </testcase>

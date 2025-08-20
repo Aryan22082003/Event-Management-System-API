@@ -158,8 +158,8 @@
         <artifactId>maven-compiler-plugin</artifactId>
         <version>3.11.0</version>
         <configuration>
-          <source>17</source>   <!-- use 21 if Jenkins is running Java 21 -->
-          <target>17</target>
+          <source>21</source>
+          <target>21</target>
           <compilerArgs>
             <arg>--add-opens</arg>
             <arg>jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED</arg>
